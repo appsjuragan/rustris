@@ -1,0 +1,10 @@
+[package]
+name = "rustris"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Essential for cross-platform TUI, input, and terminal manipulation
+crossterm = "0.27"
+# For the 7-bag random piece generation
+rand = "0.8"
